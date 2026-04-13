@@ -1,0 +1,21 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "backend",
+      "runtimeExecutable": "/Users/jeffzhan/.pyenv/versions/3.9.1/bin/python3",
+      "runtimeArgs": ["-m", "app.main"],
+      "port": 5001,
+      "autoPort": true,
+      "cwd": "/Users/jeffzhan/Documents/projects/caffienate/backend"
+    },
+    {
+      "name": "frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 5173,
+      "autoPort": true,
+      "cwd": "/Users/jeffzhan/Documents/projects/caffienate/frontend"
+    }
+  ]
+}

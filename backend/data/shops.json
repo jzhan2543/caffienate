@@ -1,0 +1,74 @@
+[
+  {
+    "id": "2c6b0ec2-4db0-48a1-a178-7d32904daeac",
+    "name": "The Grounds of Alexandria",
+    "address": "7A/2 Huntley St, Alexandria NSW 2015",
+    "lat": -33.91,
+    "lng": 151.195,
+    "google_place_id": null,
+    "created_at": "2026-04-13T16:51:09.455180+00:00"
+  },
+  {
+    "id": "6aa893c2-c5e1-40a8-8c8b-7f8614cad0ca",
+    "name": "Single O",
+    "address": "60-64 Reservoir St, Surry Hills NSW 2010",
+    "lat": -33.883,
+    "lng": 151.211,
+    "google_place_id": null,
+    "created_at": "2026-04-13T16:51:09.455180+00:00"
+  },
+  {
+    "id": "fdc305c2-d99c-4bb1-964b-6202066f80c4",
+    "name": "Mecca Coffee",
+    "address": "67 King St, Sydney NSW 2000",
+    "lat": -33.869,
+    "lng": 151.207,
+    "google_place_id": null,
+    "created_at": "2026-04-13T16:51:09.455180+00:00"
+  },
+  {
+    "id": "7a380ed8-e6bf-448c-b8c4-e03a1f6b8257",
+    "name": "Artificer",
+    "address": "547 Bourke St, Surry Hills NSW 2010",
+    "lat": -33.885,
+    "lng": 151.213,
+    "google_place_id": null,
+    "created_at": "2026-04-13T16:51:09.455180+00:00"
+  },
+  {
+    "id": "6e2d6f64-fec1-493c-aed5-728b38bb626c",
+    "name": "Edition Coffee Roasters",
+    "address": "60 Darlinghurst Rd, Darlinghurst NSW 2010",
+    "lat": -33.876,
+    "lng": 151.222,
+    "google_place_id": null,
+    "created_at": "2026-04-13T16:51:09.455180+00:00"
+  },
+  {
+    "id": "3ded3477-1d18-4ed0-8db8-83f030922020",
+    "name": "Paramount Coffee Project",
+    "address": "80 Commonwealth St, Surry Hills NSW 2010",
+    "lat": -33.882,
+    "lng": 151.21,
+    "google_place_id": null,
+    "created_at": "2026-04-13T16:51:09.455180+00:00"
+  },
+  {
+    "id": "d2f8ff85-165b-44e7-b393-ec014115ea12",
+    "name": "Reuben Hills",
+    "address": "61 Albion St, Surry Hills NSW 2010",
+    "lat": -33.884,
+    "lng": 151.209,
+    "google_place_id": null,
+    "created_at": "2026-04-13T16:51:09.455180+00:00"
+  },
+  {
+    "id": "a806a969-8336-4708-aa7a-3dba2d39b66b",
+    "name": "Stitch Coffee",
+    "address": "21 Market St, Sydney NSW 2000",
+    "lat": -33.871,
+    "lng": 151.206,
+    "google_place_id": null,
+    "created_at": "2026-04-13T16:51:09.455180+00:00"
+  }
+]
