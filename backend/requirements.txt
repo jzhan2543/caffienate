@@ -3,3 +3,4 @@ flask-cors
 pydantic
 python-dotenv
 filelock
+requests

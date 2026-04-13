@@ -35,7 +35,7 @@ class PriceEntry:
     shop_id: str
     price: float
     id: str = field(default_factory=_new_id)
-    currency: str = "AUD"
+    currency: str = "USD"
     date: str = field(default_factory=lambda: datetime.now(timezone.utc).strftime("%Y-%m-%d"))
     source: str = "manual"
     submitted_by: Optional[str] = None
